@@ -8,7 +8,7 @@ export function CTASection() {
       <div className="container mx-auto px-4">
         <div className="bg-primary rounded-2xl p-8 md:p-16 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-primary-foreground mb-4 text-balance">
-            Rejoignez le mouvement solidaire
+            Rejoignez le mouvement solidaire et éco-responsable
           </h2>
           <p className="text-primary-foreground/80 max-w-2xl mx-auto mb-8">
             Que vous soyez producteur avec des surplus ou association cherchant à nourrir ceux qui en ont besoin,
