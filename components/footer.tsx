@@ -9,10 +9,10 @@ export function Footer() {
           <div className="md:col-span-2">
             <Link href="/" className="flex items-center gap-2 mb-4">
               <Leaf className="h-6 w-6 text-primary" />
-              <span className="font-semibold text-lg">PartageLocal</span>
+              <span className="font-semibold text-lg">FoodShare</span>
             </Link>
             <p className="text-sm text-muted-foreground max-w-md">
-              PartageLocal connecte producteurs agricoles et associations caritatives pour redistribuer les surplus
+              FoodShare connecte producteurs agricoles et associations caritatives pour redistribuer les surplus
               alimentaires et lutter contre le gaspillage.
             </p>
           </div>
@@ -53,7 +53,7 @@ export function Footer() {
           </div>
         </div>
         <div className="border-t border-border mt-8 pt-8 text-center text-sm text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} PartageLocal. Tous droits réservés.</p>
+          <p>&copy; {new Date().getFullYear()} FoodShare. Tous droits réservés.</p>
         </div>
       </div>
     </footer>

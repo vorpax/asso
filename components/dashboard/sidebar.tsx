@@ -34,7 +34,7 @@ export function Sidebar({ type }: SidebarProps) {
       <div className="p-4 border-b border-border">
         <Link href="/" className="flex items-center gap-2">
           <Leaf className="h-6 w-6 text-primary" />
-          <span className="font-semibold">PartageLocal</span>
+          <span className="font-semibold">FoodShare</span>
         </Link>
       </div>
 

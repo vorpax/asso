@@ -21,7 +21,7 @@ export function HeroSection() {
             Connecter les producteurs aux associations pour une alimentation solidaire
           </h1>
           <p className="text-lg text-muted-foreground mb-8 max-w-2xl text-pretty">
-            PartageLocal facilite le don de fruits et légumes frais entre producteurs agricoles et associations
+            FoodShare facilite le don de fruits et légumes frais entre producteurs agricoles et associations
             caritatives. Ensemble, luttons contre le gaspillage alimentaire.
           </p>
 

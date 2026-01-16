@@ -8,7 +8,7 @@ const _geist = Geist({ subsets: ["latin"] })
 const _geistMono = Geist_Mono({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "PartageLocal - Dons alimentaires solidaires",
+  title: "FoodShare - Dons alimentaires solidaires",
   description:
     "Plateforme de mise en relation entre producteurs agricoles et associations pour le don de fruits et légumes frais",
 }

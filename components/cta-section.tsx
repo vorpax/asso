@@ -12,7 +12,7 @@ export function CTASection() {
           </h2>
           <p className="text-primary-foreground/80 max-w-2xl mx-auto mb-8">
             Que vous soyez producteur avec des surplus ou association cherchant à nourrir ceux qui en ont besoin,
-            PartageLocal vous connecte.
+            FoodShare vous connecte.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button size="lg" variant="secondary" asChild>

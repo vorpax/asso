@@ -13,7 +13,7 @@ export function Navbar() {
       <nav className="container mx-auto px-4 h-16 flex items-center justify-between">
         <Link href="/" className="flex items-center gap-2">
           <Leaf className="h-6 w-6 text-primary" />
-          <span className="font-semibold text-lg">PartageLocal</span>
+          <span className="font-semibold text-lg">FoodShare</span>
         </Link>
 
         <div className="hidden md:flex items-center gap-8">
